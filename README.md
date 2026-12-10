@@ -163,15 +163,7 @@ This project demonstrates fundamental Java programming concepts, including:
 
 ---
 
-## 🎬 9. Project Demonstration
-
-Watch our Campus Café project demonstration:
-
-[Watch Demo Video on YouTube](https://youtu.be/PACE-YV2K3U)
-
----
-
-## 📄 10. Project Documentation
+## 📄 9. Project Documentation
 
 The project report and original ZIP package are available in this repository.
 
@@ -179,7 +171,7 @@ The report provides further information about the development and implementation
 
 ---
 
-## 🔮 11. Future Improvements
+## 🔮 10. Future Improvements
 
 Possible future developments include:
 
@@ -192,7 +184,7 @@ Possible future developments include:
 
 ---
 
-## 👥 12. Development Team
+## 👥 11. Development Team
 
 **Group 10 – T13**
 
