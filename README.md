@@ -188,10 +188,10 @@ Possible future developments include:
 
 **Group 10 – T13**
 team: 
-muhammad athar haidar mecca
-muhammad zabaran hanif mecca
-ammareza muntazar
-fawwaz arkana nirzal
+muhammad athar haidar mecca,
+muhammad zabaran hanif mecca,
+ammareza muntazar,
+fawwaz arkana nirzal.
 
 ---
 
