@@ -187,12 +187,11 @@ Possible future developments include:
 ## 👥 11. Development Team
 
 **Group 10 – T13**
-
-Universiti Malaya
-
-Fundamentals of Programming
-
-UM Hackathon 2026
+team: 
+muhammad athar haidar mecca
+muhammad zabaran hanif mecca
+ammareza muntazar
+fawwaz arkana nirzal
 
 ---
 
